@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-Spoiler Blur</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="header">
+    <h1>NoSpoil</h1>
+  </div>
+
+  <div class="current-site">
+    <button class="toggle-btn disabled" id="toggleSite">
+      Enable on this site
+    </button>
+  </div>
+
+  <div class="sites-section">
+    <div class="section-title">Enabled Sites</div>
+    <ul class="sites-list" id="sitesList"></ul>
+    <div class="empty-state" id="emptyState">
+      No sites enabled yet.
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
