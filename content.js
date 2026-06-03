@@ -103,7 +103,7 @@ class AntiSpoilerBlur {
     
     if (EXCLUDE_KEYWORDS.some(keyword => combinedText.includes(keyword))) return true;
     if (!img.complete || !img.naturalWidth || !img.naturalHeight) return true;
-    if (img.naturalWidth < 80 || img.naturalHeight < 80) return true;
+    if (img.naturalWidth < 60 || img.naturalHeight < 60) return true;
 
     const aspectRatio = img.naturalWidth / img.naturalHeight;
     return aspectRatio > 8 || aspectRatio < 0.15;
